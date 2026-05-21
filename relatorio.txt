@@ -1,0 +1,7 @@
+
+📊 RELATÓRIO DE ESTOQUE
+Total de produtos: 1
+Quantidade total em estoque: 5
+
+⚠️ Produtos com estoque baixo (<=5):
+Caneta 4 cores: 5
